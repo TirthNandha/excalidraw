@@ -4,7 +4,9 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "brace-expansion@^1.0.0": "1.1.22"
+  "brace-expansion@^2.0.0": "2.1.8"
 
 saveExact: true
 
