@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "cross-spawn@^7.0.0": "7.1.2"
 
 saveExact: true
 
