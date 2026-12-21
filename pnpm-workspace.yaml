@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "@grpc/grpc-js@^1.0.0": "1.14.7"
 
 saveExact: true
 
