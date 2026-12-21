@@ -4,7 +4,9 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "immutable@^4.0.0": "4.3.9"
+  "immutable@^5.0.0": "5.2.1"
 
 saveExact: true
 
