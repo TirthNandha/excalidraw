@@ -61,7 +61,7 @@
     ]
   },
   "dependencies": {
-    "@braintree/sanitize-url": "6.0.2",
+    "@braintree/sanitize-url": "6.0.4",
     "@excalidraw/laser-pointer": "workspace:*",
     "browser-fs-access": "0.38.0",
     "crc-32": "0.3.0",

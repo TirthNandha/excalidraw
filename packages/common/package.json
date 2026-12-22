@@ -74,7 +74,7 @@
     "prepublishOnly": "node ../../scripts/ensure-pnpm-publish.js"
   },
   "dependencies": {
-    "@braintree/sanitize-url": "6.0.2",
+    "@braintree/sanitize-url": "6.0.4",
     "@excalidraw/math": "workspace:*",
     "es6-promise-pool": "2.5.0",
     "nanoid": "3.3.8",
