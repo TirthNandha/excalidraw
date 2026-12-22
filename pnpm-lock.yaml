@@ -434,8 +434,8 @@ importers:
         specifier: 3.3.8
         version: 3.3.8
       pako:
-        specifier: 2.0.3
-        version: 2.0.3
+        specifier: 2.2.0
+        version: 2.2.0
       perfect-freehand:
         specifier: 1.2.0
         version: 1.2.0
@@ -575,8 +575,8 @@ importers:
         specifier: 0.3.0
         version: 0.3.0
       pako:
-        specifier: 2.0.3
-        version: 2.0.3
+        specifier: 2.2.0
+        version: 2.2.0
       perfect-freehand:
         specifier: 1.2.0
         version: 1.2.0
@@ -5358,8 +5358,8 @@ packages:
   package-json-from-dist@1.0.1:
     resolution: {integrity: sha512-UEZIS3/by4OC8vL3P2dTXRETpebLI2NiI5vIrjaD/5UtrkFX/tNbwjTSRAGC/+7CAo2pIcBaRgWmcBBHcsaCIw==}
 
-  pako@2.0.3:
-    resolution: {integrity: sha512-WjR1hOeg+kki3ZIOjaf4b5WVcay1jaliKSYiEaB1XzwhMQZJxRdQRv0V31EKBYlxb4T7SK3hjfc/jxyU64BoSw==}
+  pako@2.2.0:
+    resolution: {integrity: sha512-zJq6RP/5q+TO2OpFV3FHzlPnFjmkb7Nc99a5SNjJE+uu/PkpChs+NIZSSzbBoD+6kjiISXjfYdwj1ZRQ81dz/w==}
 
   param-case@3.0.4:
     resolution: {integrity: sha512-RXlj7zCYokReqWpOPH9oYivUzLYZ5vAPIfEmCTNViosC78F8F0H9y7T7gG2M39ymgutxF5gcFEsyZQSph9Bp3A==}
@@ -12062,7 +12062,7 @@ snapshots:
 
   package-json-from-dist@1.0.1: {}
 
-  pako@2.0.3: {}
+  pako@2.2.0: {}
 
   param-case@3.0.4:
     dependencies:
