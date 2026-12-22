@@ -6,6 +6,7 @@ import {
   lineNumbers,
   placeholder as cmPlaceholder,
   drawSelection,
+  type Command,
 } from "@codemirror/view";
 import { Compartment, EditorState, type Extension } from "@codemirror/state";
 import {
@@ -157,7 +158,11 @@ const CodeMirrorEditor = ({
               },
             },
             // historyKeymap binds Mod-Shift-z only on Mac; add it for all platforms
-            { key: "Mod-Shift-z", run: redo, preventDefault: true },
+            {
+              key: "Mod-Shift-z",
+              run: redo as unknown as Command,
+              preventDefault: true,
+            },
           ]),
           EditorView.updateListener.of((update) => {
             if (update.docChanged) {
