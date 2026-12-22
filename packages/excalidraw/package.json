@@ -140,7 +140,7 @@
     "@excalidraw/math": "workspace:*",
     "@excalidraw/mermaid-to-excalidraw": "3.6.0",
     "@excalidraw/sloppy": "workspace:*",
-    "@lezer/highlight": "^1.0.0",
+    "@lezer/highlight": "^1.2.5",
     "browser-fs-access": "0.38.0",
     "canvas-roundrect-polyfill": "0.0.1",
     "clsx": "1.1.1",
