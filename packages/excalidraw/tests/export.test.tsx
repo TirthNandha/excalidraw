@@ -63,18 +63,6 @@ const testElements = [
   },
 ];
 
-// tiny polyfill for TextDecoder.decode on which we depend
-Object.defineProperty(window, "TextDecoder", {
-  value: class TextDecoder {
-    decode(ab: ArrayBuffer) {
-      return new Uint8Array(ab).reduce(
-        (acc, c) => acc + String.fromCharCode(c),
-        "",
-      );
-    }
-  },
-});
-
 describe("export", () => {
   beforeEach(async () => {
     await render(<Excalidraw />);
