@@ -422,8 +422,8 @@ importers:
         specifier: 2.11.0
         version: 2.11.0(@types/react@19.0.10)(react@19.0.0)
       jotai-scope:
-        specifier: 0.7.2
-        version: 0.7.2(jotai@2.11.0(@types/react@19.0.10)(react@19.0.0))(react@19.0.0)
+        specifier: 0.7.5
+        version: 0.7.5(jotai@2.11.0(@types/react@19.0.10)(react@19.0.0))(react@19.0.0)
       lodash.debounce:
         specifier: 4.0.8
         version: 4.0.8
@@ -4916,11 +4916,12 @@ packages:
     resolution: {integrity: sha512-7vuh85V5cdDofPyxn58nrPjBktZo0u9x1g8WtjQol+jZDaE+fhN+cIvTj11GndBnMnyfrUOG1sZQxCdjKh+DKg==}
     engines: {node: '>= 10.13.0'}
 
-  jotai-scope@0.7.2:
-    resolution: {integrity: sha512-Gwed97f3dDObrO43++2lRcgOqw4O2sdr4JCjP/7eHK1oPACDJ7xKHGScpJX9XaflU+KBHXF+VhwECnzcaQiShg==}
+  jotai-scope@0.7.5:
+    resolution: {integrity: sha512-hhD5V8U3SkLRe38nOLqVR58RbAWX+rGVxACP6Tm3VOjtZ4MnlpuS9bmDCNfaFq5xWNFlh3dLErdL2roSpVQEqw==}
+    engines: {node: '>=14.0.0'}
     peerDependencies:
-      jotai: '>=2.9.2'
-      react: '>=17.0.0'
+      jotai: '>=2.9.3'
+      react: '>=16.0.0'
 
   jotai@2.11.0:
     resolution: {integrity: sha512-zKfoBBD1uDw3rljwHkt0fWuja1B76R7CjznuBO+mSX6jpsO1EBeWNRKpeaQho9yPI/pvCv4recGfgOXGxwPZvQ==}
@@ -11619,7 +11620,7 @@ snapshots:
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jotai-scope@0.7.2(jotai@2.11.0(@types/react@19.0.10)(react@19.0.0))(react@19.0.0):
+  jotai-scope@0.7.5(jotai@2.11.0(@types/react@19.0.10)(react@19.0.0))(react@19.0.0):
     dependencies:
       jotai: 2.11.0(@types/react@19.0.10)(react@19.0.0)
       react: 19.0.0
