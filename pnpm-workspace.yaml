@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "@babel/plugin-transform-modules-systemjs@^7.0.0": "7.29.18"
 
 saveExact: true
 
