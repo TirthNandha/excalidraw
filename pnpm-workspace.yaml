@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "follow-redirects@^1.0.0": "1.16.3"
 
 saveExact: true
 
