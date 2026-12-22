@@ -93,8 +93,8 @@ importers:
         specifier: 3.1.7
         version: 3.1.7
       fonteditor-core:
-        specifier: 2.4.0
-        version: 2.4.0
+        specifier: 2.6.3
+        version: 2.6.3
       http-server:
         specifier: 14.1.1
         version: 14.1.1(debug@4.4.0(supports-color@9.4.0))(supports-color@9.4.0)
@@ -4442,8 +4442,8 @@ packages:
       debug:
         optional: true
 
-  fonteditor-core@2.4.0:
-    resolution: {integrity: sha512-c8o4EKdcTJXNtYeoiJ7Y6pNDM5fTpeAneEz4lV4E8YrTe7liqrOyNeLI8SPxY0RR0S0nSpHcop1Wyoz4AlYTuQ==}
+  fonteditor-core@2.6.3:
+    resolution: {integrity: sha512-YUryIKjkenjZ41E7JvM3V+02Ak4mTHDDTwBWgs9KBzypzHqLZHuua1UDRevZNTKawmnq1dbBAa70Jddl2+F4FQ==}
 
   for-each@0.3.5:
     resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
@@ -11112,7 +11112,7 @@ snapshots:
     optionalDependencies:
       debug: 4.4.0(supports-color@9.4.0)
 
-  fonteditor-core@2.4.0:
+  fonteditor-core@2.6.3:
     dependencies:
       '@xmldom/xmldom': 0.8.10
 
