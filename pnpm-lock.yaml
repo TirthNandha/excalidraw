@@ -90,8 +90,8 @@ importers:
         specifier: 3.3.1
         version: 3.3.1(eslint-config-prettier@8.5.0(eslint@7.32.0(supports-color@9.4.0)))(eslint@7.32.0(supports-color@9.4.0))(prettier@2.6.2)
       fake-indexeddb:
-        specifier: 3.1.7
-        version: 3.1.7
+        specifier: 3.1.8
+        version: 3.1.8
       fonteditor-core:
         specifier: 2.4.0
         version: 2.4.0
@@ -507,8 +507,8 @@ importers:
         specifier: 7.32.2
         version: 7.32.2(eslint@7.32.0(supports-color@9.4.0))
       fake-indexeddb:
-        specifier: 3.1.7
-        version: 3.1.7
+        specifier: 3.1.8
+        version: 3.1.8
       harfbuzzjs:
         specifier: 0.3.6
         version: 0.3.6
@@ -4361,8 +4361,8 @@ packages:
     engines: {node: '>= 10.17.0'}
     hasBin: true
 
-  fake-indexeddb@3.1.7:
-    resolution: {integrity: sha512-CUGeCzCOVjmeKi2C0pcvSh6NDU6uQIaS+7YyR++tO/atJJujkBYVhDvfePdz/U8bD33BMVWirsr1MKczfAqbjA==}
+  fake-indexeddb@3.1.8:
+    resolution: {integrity: sha512-7umIgcdnDfNcjw0ZaoD6yR2BflngKmPsyzZC+sV2fdttwz5bH6B6CCaNzzD+MURfRg8pvr/aL0trfNx65FLiDg==}
 
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
@@ -11008,7 +11008,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  fake-indexeddb@3.1.7:
+  fake-indexeddb@3.1.8:
     dependencies:
       realistic-structured-clone: 2.0.4
 
