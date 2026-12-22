@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "@sentry/browser@^9.0.0": "9.47.2"
 
 saveExact: true
 
