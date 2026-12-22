@@ -6,6 +6,7 @@ settings:
 
 overrides:
   strip-ansi: 6.0.1
+  i18next-browser-languagedetector@^6.0.0: 6.1.8
 
 importers:
 
@@ -248,8 +249,8 @@ importers:
         specifier: 11.3.1
         version: 11.3.1
       i18next-browser-languagedetector:
-        specifier: 6.1.4
-        version: 6.1.4
+        specifier: 6.1.8
+        version: 6.1.8
       idb-keyval:
         specifier: 6.0.3
         version: 6.0.3
@@ -4670,8 +4671,8 @@ packages:
     engines: {node: '>=12'}
     hasBin: true
 
-  i18next-browser-languagedetector@6.1.4:
-    resolution: {integrity: sha512-wukWnFeU7rKIWT66VU5i8I+3Zc4wReGcuDK2+kuFhtoxBRGWGdvYI9UQmqNL/yQH1KogWwh+xGEaIPH8V/i2Zg==}
+  i18next-browser-languagedetector@6.1.8:
+    resolution: {integrity: sha512-Svm+MduCElO0Meqpj1kJAriTC6OhI41VhlT/A0UPjGoPZBhAHIaGE5EfsHlTpgdH09UVX7rcc72pSDDBeKSQQA==}
 
   iconv-lite@0.6.3:
     resolution: {integrity: sha512-4fCk79wshMdzMp2rH06qWrJE4iolqLhCUH+OiuIgU++RB0+94NlDL81atO7GX55uUKueo0txHNtvEyI6D7WdMw==}
@@ -11366,7 +11367,7 @@ snapshots:
 
   husky@7.0.4: {}
 
-  i18next-browser-languagedetector@6.1.4:
+  i18next-browser-languagedetector@6.1.8:
     dependencies:
       '@babel/runtime': 7.26.9
 

@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "i18next-browser-languagedetector@^6.0.0": "6.1.8"
 
 saveExact: true
 
