@@ -43,6 +43,7 @@ const POLYGON_POINTS = points(7, 150);
 const CURVE_POINTS_2 = points(2, 100);
 const CURVE_POINTS_3 = points(3, 100);
 const CURVE_POINTS_12 = points(12, 200);
+const CURVE_POINTS_1 = points(1, 100);
 
 const SHAPES: Shape[] = [
   {
@@ -98,6 +99,26 @@ const SHAPES: Shape[] = [
   {
     name: "curve (12 points)",
     draw: (g, o) => g.curve(copy(CURVE_POINTS_12), o),
+  },
+  {
+    name: "curve (empty)",
+    draw: (g, o) => g.curve([], o),
+  },
+  {
+    name: "curve (only empty segment)",
+    draw: (g, o) => g.curve([[]], o),
+  },
+  {
+    name: "curve (1 point)",
+    draw: (g, o) => g.curve(copy(CURVE_POINTS_1), o),
+  },
+  {
+    name: "curve (multi-segment)",
+    draw: (g, o) =>
+      g.curve(
+        [copy(CURVE_POINTS_3), [], copy(CURVE_POINTS_2), copy(CURVE_POINTS_12)],
+        o,
+      ),
   },
   {
     // the shape of an Excalidraw rounded rectangle
@@ -335,6 +356,7 @@ describe("parity with roughjs 4.6.4", () => {
         rough.linearPath(copy(pts), options);
         rough.polygon(copy(pts), options);
         rough.curve(copy(pts), options);
+        rough.curve([copy(pts), copy(CURVE_POINTS_3)], options);
         rough.path("M0 0 Q 50 50 100 0 T 200 0", options);
       });
     }
@@ -346,6 +368,12 @@ describe("parity with roughjs 4.6.4", () => {
     expect(svg.polygon(copy(pts), options).outerHTML).toBe(
       usvg.polygon(copy(pts), options).outerHTML,
     );
+    expect(svg.curve(copy(pts), options).outerHTML).toBe(
+      usvg.curve(copy(pts), options).outerHTML,
+    );
+    expect(
+      svg.curve([copy(pts), copy(CURVE_POINTS_3)], options).outerHTML,
+    ).toBe(usvg.curve([copy(pts), copy(CURVE_POINTS_3)], options).outerHTML);
     expect(svg.path("M0 0 C 10 40 60 40 70 0", options).outerHTML).toBe(
       usvg.path("M0 0 C 10 40 60 40 70 0", options).outerHTML,
     );

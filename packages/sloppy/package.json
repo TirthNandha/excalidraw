@@ -61,7 +61,7 @@
     "@excalidraw/math": "workspace:*"
   },
   "devDependencies": {
-    "roughjs": "4.6.4"
+    "roughjs": "4.6.6"
   },
   "scripts": {
     "gen:types": "rimraf types && tsc",
