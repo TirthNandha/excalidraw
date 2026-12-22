@@ -130,7 +130,7 @@
     "@braintree/sanitize-url": "6.0.2",
     "@codemirror/commands": "^6.0.0",
     "@codemirror/language": "^6.0.0",
-    "@codemirror/state": "^6.0.0",
+    "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.0.0",
     "@excalidraw/common": "workspace:*",
     "@excalidraw/element": "workspace:*",
