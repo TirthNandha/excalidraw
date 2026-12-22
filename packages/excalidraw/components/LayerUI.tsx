@@ -898,19 +898,20 @@ const LayerUI = ({
         />
       )}
       <ActiveConfirmDialog />
-      {defaultUIEnabled && appState.openDialog?.name === "elementLinkSelector" && (
-        <ElementLinkDialog
-          sourceElementId={appState.openDialog.sourceElementId}
-          onClose={() => {
-            setAppState({
-              openDialog: null,
-            });
-          }}
-          scene={app.scene}
-          appState={appState}
-          generateLinkForSelection={generateLinkForSelection}
-        />
-      )}
+      {defaultUIEnabled &&
+        appState.openDialog?.name === "elementLinkSelector" && (
+          <ElementLinkDialog
+            sourceElementId={appState.openDialog.sourceElementId}
+            onClose={() => {
+              setAppState({
+                openDialog: null,
+              });
+            }}
+            scene={app.scene}
+            appState={appState}
+            generateLinkForSelection={generateLinkForSelection}
+          />
+        )}
       <tunnels.OverwriteConfirmDialogTunnel.Out />
       {renderImageExportDialog()}
       {renderJSONExportDialog()}

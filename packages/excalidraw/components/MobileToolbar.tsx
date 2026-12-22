@@ -113,7 +113,7 @@ export const MobileToolbar = ({ app, setAppState }: MobileToolbarProps) => {
   const showImageToolOutside = toolbarWidth >= MIN_WIDTH + 2 * ADDITIONAL_WIDTH;
   const showFrameToolOutside = toolbarWidth >= MIN_WIDTH + 3 * ADDITIONAL_WIDTH;
 
-  const extraTools: readonly typeof activeTool.type[] = (
+  const extraTools: readonly (typeof activeTool.type)[] = (
     [
       "text",
       "stickynote",

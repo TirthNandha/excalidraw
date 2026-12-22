@@ -877,7 +877,7 @@ export class AppText {
           container,
         ),
       )
-      .reduce<typeof hits[number] | null>(
+      .reduce<(typeof hits)[number] | null>(
         (innermost, hit) =>
           !innermost || hit.area < innermost.area ? hit : innermost,
         null,

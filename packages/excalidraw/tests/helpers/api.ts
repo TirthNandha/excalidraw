@@ -26,13 +26,14 @@ import {
   newTextElement,
 } from "@excalidraw/element";
 
-import { isUsingAdaptiveRadius, getSelectedElements } from "@excalidraw/element";
-
+import {
+  isUsingAdaptiveRadius,
+  getSelectedElements,
+} from "@excalidraw/element";
 
 import { FONT_SIZES } from "@excalidraw/common";
 
 import { createEvent, fireEvent, act } from "@testing-library/react";
-
 
 import type {
   ExcalidrawElement,
@@ -69,8 +70,6 @@ import type { Action } from "../../actions/types";
 import type App from "../../components/App";
 import type { AppState } from "../../types";
 
-
-
 const readFile = util.promisify(fs.readFile);
 // so that window.h is available when App.tsx is not imported as well.
 createTestHook();
@@ -98,21 +97,24 @@ export class API {
     });
   };
 
-  static setSelectedElements = (elements: NonDeletedExcalidrawElement[], editingGroupId?: string | null) => {
+  static setSelectedElements = (
+    elements: NonDeletedExcalidrawElement[],
+    editingGroupId?: string | null,
+  ) => {
     act(() => {
       h.setState({
         ...selectGroupsForSelectedElements(
-        {
-          editingGroupId: editingGroupId ?? null,
-          selectedElementIds: elements.reduce((acc, element) => {
-            acc[element.id] = true;
-            return acc;
-          }, {} as Record<ExcalidrawElement["id"], true>),
-        },
-        elements,
-        h.state,
-        h.app,
-        )
+          {
+            editingGroupId: editingGroupId ?? null,
+            selectedElementIds: elements.reduce((acc, element) => {
+              acc[element.id] = true;
+              return acc;
+            }, {} as Record<ExcalidrawElement["id"], true>),
+          },
+          elements,
+          h.state,
+          h.app,
+        ),
       });
     });
   };
@@ -168,8 +170,11 @@ export class API {
   };
 
   static getElement = <T extends ExcalidrawElement>(element: T): T => {
-    return h.app.scene.getElementsMapIncludingDeleted().get(element.id) as T || element;
-  }
+    return (
+      (h.app.scene.getElementsMapIncludingDeleted().get(element.id) as T) ||
+      element
+    );
+  };
 
   static createElement = <
     T extends Exclude<ExcalidrawElementType, "selection"> = "rectangle",
@@ -221,7 +226,9 @@ export class API {
     containerId?: T extends "text"
       ? ExcalidrawTextElement["containerId"]
       : never;
-    points?: T extends "arrow" | "line" | "freedraw" ? readonly LocalPoint[] : never;
+    points?: T extends "arrow" | "line" | "freedraw"
+      ? readonly LocalPoint[]
+      : never;
     polygon?: T extends "line" ? boolean : never;
     arc?: T extends "ellipse" ? ExcalidrawEllipseElement["arc"] : never;
     strokeOptions?: T extends "freedraw"
@@ -232,16 +239,24 @@ export class API {
     scale?: T extends "image" ? ExcalidrawImageElement["scale"] : never;
     status?: T extends "image" ? ExcalidrawImageElement["status"] : never;
     startBinding?: T extends "arrow"
-      ? ExcalidrawArrowElement["startBinding"] | ExcalidrawElbowArrowElement["startBinding"]
+      ?
+          | ExcalidrawArrowElement["startBinding"]
+          | ExcalidrawElbowArrowElement["startBinding"]
       : never;
     endBinding?: T extends "arrow"
-      ? ExcalidrawArrowElement["endBinding"] | ExcalidrawElbowArrowElement["endBinding"]
+      ?
+          | ExcalidrawArrowElement["endBinding"]
+          | ExcalidrawElbowArrowElement["endBinding"]
       : never;
     startArrowhead?: T extends "arrow"
-      ? ExcalidrawArrowElement["startArrowhead"] | ExcalidrawElbowArrowElement["startArrowhead"]
+      ?
+          | ExcalidrawArrowElement["startArrowhead"]
+          | ExcalidrawElbowArrowElement["startArrowhead"]
       : never;
     endArrowhead?: T extends "arrow"
-      ? ExcalidrawArrowElement["endArrowhead"] | ExcalidrawElbowArrowElement["endArrowhead"]
+      ?
+          | ExcalidrawArrowElement["endArrowhead"]
+          | ExcalidrawElbowArrowElement["endArrowhead"]
       : never;
     elbowed?: boolean;
     fixedSegments?: FixedSegment[] | null;
@@ -307,15 +322,16 @@ export class API {
       )
         ? {
             type: isUsingAdaptiveRadius(type)
-                    ? ROUNDNESS.ADAPTIVE_RADIUS
-                    : ROUNDNESS.PROPORTIONAL_RADIUS,
+              ? ROUNDNESS.ADAPTIVE_RADIUS
+              : ROUNDNESS.PROPORTIONAL_RADIUS,
           }
         : null,
       roughness: rest.roughness ?? appState.currentItemRoughness,
       opacity: rest.opacity ?? appState.currentItemOpacity,
       boundElements: rest.boundElements ?? null,
       locked: rest.locked ?? false,
-      created: rest.created === undefined ? getUpdatedTimestamp() : rest.created,
+      created:
+        rest.created === undefined ? getUpdatedTimestamp() : rest.created,
     };
     switch (type) {
       case "rectangle":
@@ -466,18 +482,15 @@ export class API {
         opts?.label?.frameId === undefined
           ? opts?.frameId ?? null
           : opts?.label?.frameId ?? null,
-      groupIds: opts?.label?.groupIds === undefined
-      ? opts?.groupIds
-      : opts?.label?.groupIds ,
-
+      groupIds:
+        opts?.label?.groupIds === undefined
+          ? opts?.groupIds
+          : opts?.label?.groupIds,
     });
 
-    h.app.scene.mutateElement(
-      rectangle,
-      {
-        boundElements: [{ type: "text", id: text.id }],
-      },
-    );
+    h.app.scene.mutateElement(rectangle, {
+      boundElements: [{ type: "text", id: text.id }],
+    });
 
     return [rectangle, text];
   };
@@ -505,12 +518,9 @@ export class API {
           : opts?.label?.frameId ?? null,
     });
 
-    h.app.scene.mutateElement(
-      arrow,
-      {
-        boundElements: [{ type: "text", id: text.id }],
-      },
-    );
+    h.app.scene.mutateElement(arrow, {
+      boundElements: [{ type: "text", id: text.id }],
+    });
 
     return [arrow, text];
   };
@@ -532,13 +542,23 @@ export class API {
     });
   };
 
-  static drop = async (items: ({kind: "string", value: string, type: string} | {kind: "file", file: File | Blob, type?: string })[]) => {
-
+  static drop = async (
+    items: (
+      | { kind: "string"; value: string; type: string }
+      | { kind: "file"; file: File | Blob; type?: string }
+    )[],
+  ) => {
     const fileDropEvent = createEvent.drop(GlobalTestState.interactiveCanvas);
 
-    const dataTransferFileItems = items.filter(i => i.kind === "file") as {kind: "file", file: File | Blob, type: string }[];
+    const dataTransferFileItems = items.filter((i) => i.kind === "file") as {
+      kind: "file";
+      file: File | Blob;
+      type: string;
+    }[];
 
-    const files = dataTransferFileItems.map(item => item.file) as File[] & { item: (index: number) => File };
+    const files = dataTransferFileItems.map((item) => item.file) as File[] & {
+      item: (index: number) => File;
+    };
     // https://developer.mozilla.org/en-US/docs/Web/API/FileList/item
     files.item = (index: number) => files[index];
 
@@ -548,7 +568,7 @@ export class API {
         files,
         // https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/items
         items: items.map((item, idx) => {
-          if (item.kind === "string")  {
+          if (item.kind === "string") {
             return {
               kind: "string",
               type: item.type,
@@ -565,10 +585,18 @@ export class API {
         }),
         // https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/getData
         getData: (type: string) => {
-          return items.find((item) => item.type === "string" && item.type === type) || "";
+          return (
+            items.find(
+              (item) => item.type === "string" && item.type === type,
+            ) || ""
+          );
         },
         // https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/types
-        types: Array.from(new Set(items.map((item) => item.kind === "file" ? "Files" : item.type))),
+        types: Array.from(
+          new Set(
+            items.map((item) => (item.kind === "file" ? "Files" : item.type)),
+          ),
+        ),
       },
     });
     Object.defineProperty(fileDropEvent, "clientX", {
