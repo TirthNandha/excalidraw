@@ -166,7 +166,7 @@
   },
   "devDependencies": {
     "@size-limit/preset-big-lib": "9.0.0",
-    "@testing-library/dom": "10.4.0",
+    "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "6.6.3",
     "@testing-library/react": "16.2.0",
     "@types/lodash.debounce": "4.0.8",
