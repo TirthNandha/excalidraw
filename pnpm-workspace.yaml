@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "@protobufjs/utf8@^1.0.0": "1.1.2"
 
 saveExact: true
 
