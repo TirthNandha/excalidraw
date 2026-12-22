@@ -186,11 +186,11 @@ export class RoughGenerator {
     return this._d("ellipseArc", paths, o);
   }
 
-  curve(points: Point[], options?: Options): Drawable {
+  curve(points: Point[] | Point[][], options?: Options): Drawable {
     const o = this._o(options);
     const paths: OpSet[] = [];
     const outline = curve(points, o);
-    if (o.fill && o.fill !== NOS && points.length >= 3) {
+    if (o.fill && o.fill !== NOS) {
       if (o.fillStyle === "solid") {
         const fillShape = curve(points, {
           ...o,
@@ -202,13 +202,39 @@ export class RoughGenerator {
           ops: this._mergedShape(fillShape.ops),
         });
       } else {
-        const bcurve = curveToBezier(points);
-        const polyPoints = pointsOnBezierCurves(
-          bcurve,
-          10,
-          (1 + o.roughness) / 2,
-        );
-        paths.push(patternFillPolygons([polyPoints], o));
+        const polyPoints: Point[] = [];
+        const inputPoints = points;
+        if (inputPoints.length) {
+          const p1 = inputPoints[0];
+          const pointsList =
+            typeof p1[0] === "number"
+              ? [inputPoints as Point[]]
+              : (inputPoints as Point[][]);
+          for (const pts of pointsList) {
+            if (pts.length < 3) {
+              polyPoints.push(...pts.map(([x, y]): Point => [x, y]));
+            } else if (pts.length === 3) {
+              polyPoints.push(
+                ...pointsOnBezierCurves(
+                  curveToBezier([pts[0], pts[0], pts[1], pts[2]]),
+                  10,
+                  (1 + o.roughness) / 2,
+                ),
+              );
+            } else {
+              polyPoints.push(
+                ...pointsOnBezierCurves(
+                  curveToBezier(pts),
+                  10,
+                  (1 + o.roughness) / 2,
+                ),
+              );
+            }
+          }
+        }
+        if (polyPoints.length) {
+          paths.push(patternFillPolygons([polyPoints], o));
+        }
       }
     }
     if (o.stroke !== NOS) {
