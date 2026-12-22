@@ -6,6 +6,7 @@ settings:
 
 overrides:
   strip-ansi: 6.0.1
+  '@babel/runtime@^7.0.0': 7.29.19
 
 importers:
 
@@ -1272,8 +1273,8 @@ packages:
     peerDependencies:
       '@babel/core': ^7.0.0-0
 
-  '@babel/runtime@7.26.9':
-    resolution: {integrity: sha512-aA63XwOkcl4xxQa3HjPMqOP6LiK0ZDv3mUPYEFXkpHbaFjtGggE1A61FjFzJnB+p7/oy2gA8E+rcBNl/zC1tMg==}
+  '@babel/runtime@7.29.19':
+    resolution: {integrity: sha512-+JezpAGYSxs8/Yd+4fNxF/LkLzqd/YXn6RGpTsU4peX1EhXkUUYJ/A4fgEDh74BRCaznV/1jaN7ovUS+xN/Hbg==}
     engines: {node: '>=6.9.0'}
 
   '@babel/template@7.26.9':
@@ -5675,9 +5676,6 @@ packages:
   regenerate@1.4.2:
     resolution: {integrity: sha512-zrceR/XhGYU/d/opr2EKO7aRHUeiBI8qjtfHqADTwZd6Szfy16la6kqD0MIUs5z5hx6AaKa+PixpPrR289+I0A==}
 
-  regenerator-runtime@0.14.1:
-    resolution: {integrity: sha512-dYnhHh0nJoMfnkZs6GmmhFknAGRrLznOu5nc9ML+EJxGvrx6H7teuevqVqCuPcPK//3eDrrjQhehXVx9cnkGdw==}
-
   regenerator-transform@0.15.2:
     resolution: {integrity: sha512-hfMp2BoF0qOk3uc5V20ALGDS2ddjQaLrdl7xrGXvAIow7qeWRM2VA2HuCHkUKk9slq3VwEwLNK3DFBqDfPGYtg==}
 
@@ -7606,9 +7604,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/runtime@7.26.9':
-    dependencies:
-      regenerator-runtime: 0.14.1
+  '@babel/runtime@7.29.19': {}
 
   '@babel/template@7.26.9':
     dependencies:
@@ -9409,7 +9405,7 @@ snapshots:
   '@testing-library/dom@10.4.0':
     dependencies:
       '@babel/code-frame': 7.26.2
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.29.19
       '@types/aria-query': 5.0.4
       aria-query: 5.3.0
       chalk: 4.1.2
@@ -9429,7 +9425,7 @@ snapshots:
 
   '@testing-library/react@16.2.0(@testing-library/dom@10.4.0)(@types/react-dom@19.0.4(@types/react@19.0.10))(@types/react@19.0.10)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)':
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.29.19
       '@testing-library/dom': 10.4.0
       react: 19.0.0
       react-dom: 19.0.0(react@19.0.0)
@@ -9983,7 +9979,7 @@ snapshots:
 
   babel-plugin-macros@3.1.0:
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.29.19
       cosmiconfig: 7.1.0
       resolve: 1.22.10
 
@@ -10037,7 +10033,7 @@ snapshots:
       '@babel/preset-env': 7.26.9(@babel/core@7.26.9(supports-color@9.4.0))(supports-color@9.4.0)
       '@babel/preset-react': 7.26.3(@babel/core@7.26.9(supports-color@9.4.0))(supports-color@9.4.0)
       '@babel/preset-typescript': 7.26.0(@babel/core@7.26.9(supports-color@9.4.0))(supports-color@9.4.0)
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.29.19
       babel-plugin-macros: 3.1.0
       babel-plugin-transform-react-remove-prop-types: 0.4.24
     transitivePeerDependencies:
@@ -11368,7 +11364,7 @@ snapshots:
 
   i18next-browser-languagedetector@6.1.4:
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.29.19
 
   iconv-lite@0.6.3:
     dependencies:
@@ -12433,11 +12429,9 @@ snapshots:
 
   regenerate@1.4.2: {}
 
-  regenerator-runtime@0.14.1: {}
-
   regenerator-transform@0.15.2:
     dependencies:
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.29.19
 
   regexp.prototype.flags@1.5.4:
     dependencies:
@@ -13492,7 +13486,7 @@ snapshots:
       '@apideck/better-ajv-errors': 0.3.6(ajv@8.17.1)
       '@babel/core': 7.26.9(supports-color@9.4.0)
       '@babel/preset-env': 7.26.9(@babel/core@7.26.9(supports-color@9.4.0))(supports-color@9.4.0)
-      '@babel/runtime': 7.26.9
+      '@babel/runtime': 7.29.19
       '@rollup/plugin-babel': 5.3.1(@babel/core@7.26.9(supports-color@9.4.0))(rollup@2.79.2)(supports-color@9.4.0)
       '@rollup/plugin-node-resolve': 15.3.1(rollup@2.79.2)
       '@rollup/plugin-replace': 2.4.2(rollup@2.79.2)
