@@ -331,8 +331,8 @@ importers:
         specifier: 4.1.1
         version: 4.1.1
       perfect-freehand:
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.2.3
+        version: 1.2.3
     devDependencies:
       '@excalidraw/laser-pointer':
         specifier: workspace:*
@@ -437,8 +437,8 @@ importers:
         specifier: 2.0.3
         version: 2.0.3
       perfect-freehand:
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.2.3
+        version: 1.2.3
       pica:
         specifier: 7.1.1
         version: 7.1.1
@@ -578,8 +578,8 @@ importers:
         specifier: 2.0.3
         version: 2.0.3
       perfect-freehand:
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.2.3
+        version: 1.2.3
       png-chunk-text:
         specifier: 1.0.0
         version: 1.0.0
@@ -5434,8 +5434,8 @@ packages:
   pepjs@0.5.3:
     resolution: {integrity: sha512-5yHVB9OHqKd9fr/OIsn8ss0NgThQ9buaqrEuwr9Or5YjPp6h+WTDKWZI+xZLaBGZCtODTnFtlSHNmhFsq67THg==}
 
-  perfect-freehand@1.2.0:
-    resolution: {integrity: sha512-h/0ikF1M3phW7CwpZ5MMvKnfpHficWoOEyr//KVNTxV4F6deRK1eYMtHyBKEAKFK0aXIEUK9oBvlF6PNXMDsAw==}
+  perfect-freehand@1.2.3:
+    resolution: {integrity: sha512-bHZSfqDHGNlPpgH2yxXgPHlQSPpEbo+qg7li0M78J9vNAi2yjwLeA4x79BEQhX44lEWpCLSFCeRZwpw0niiXPA==}
 
   pica@7.1.1:
     resolution: {integrity: sha512-WY73tMvNzXWEld2LicT9Y260L43isrZ85tPuqRyvtkljSDLmnNFQmZICt4xUJMVulmcc6L9O7jbBrtx3DOz/YQ==}
@@ -12124,7 +12124,7 @@ snapshots:
 
   pepjs@0.5.3: {}
 
-  perfect-freehand@1.2.0: {}
+  perfect-freehand@1.2.3: {}
 
   pica@7.1.1:
     dependencies:
