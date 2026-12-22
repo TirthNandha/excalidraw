@@ -419,11 +419,11 @@ importers:
         specifier: 3.0.1
         version: 3.0.1
       jotai:
-        specifier: 2.11.0
-        version: 2.11.0(@types/react@19.0.10)(react@19.0.0)
+        specifier: 2.20.3
+        version: 2.20.3(@babel/core@7.26.9(supports-color@9.4.0))(@babel/template@7.26.9)(@types/react@19.0.10)(react@19.0.0)
       jotai-scope:
         specifier: 0.7.2
-        version: 0.7.2(jotai@2.11.0(@types/react@19.0.10)(react@19.0.0))(react@19.0.0)
+        version: 0.7.2(jotai@2.20.3(@babel/core@7.26.9(supports-color@9.4.0))(@babel/template@7.26.9)(@types/react@19.0.10)(react@19.0.0))(react@19.0.0)
       lodash.debounce:
         specifier: 4.0.8
         version: 4.0.8
@@ -4929,6 +4929,24 @@ packages:
       '@types/react': '>=17.0.0'
       react: '>=17.0.0'
     peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      react:
+        optional: true
+
+  jotai@2.20.3:
+    resolution: {integrity: sha512-N8L9FUbeGDP+0qNJw1FebOxt+5hk+jTOwUA2LlRE4C081jUcY6F1T/FSETp4DT2/INMtiSRZyNm2D+yZdzrSgA==}
+    engines: {node: '>=12.20.0'}
+    peerDependencies:
+      '@babel/core': '>=7.0.0'
+      '@babel/template': '>=7.0.0'
+      '@types/react': '>=17.0.0'
+      react: '>=17.0.0'
+    peerDependenciesMeta:
+      '@babel/core':
+        optional: true
+      '@babel/template':
+        optional: true
       '@types/react':
         optional: true
       react:
@@ -11619,13 +11637,20 @@ snapshots:
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
-  jotai-scope@0.7.2(jotai@2.11.0(@types/react@19.0.10)(react@19.0.0))(react@19.0.0):
+  jotai-scope@0.7.2(jotai@2.20.3(@babel/core@7.26.9(supports-color@9.4.0))(@babel/template@7.26.9)(@types/react@19.0.10)(react@19.0.0))(react@19.0.0):
     dependencies:
-      jotai: 2.11.0(@types/react@19.0.10)(react@19.0.0)
+      jotai: 2.20.3(@babel/core@7.26.9(supports-color@9.4.0))(@babel/template@7.26.9)(@types/react@19.0.10)(react@19.0.0)
       react: 19.0.0
 
   jotai@2.11.0(@types/react@19.0.10)(react@19.0.0):
     optionalDependencies:
+      '@types/react': 19.0.10
+      react: 19.0.0
+
+  jotai@2.20.3(@babel/core@7.26.9(supports-color@9.4.0))(@babel/template@7.26.9)(@types/react@19.0.10)(react@19.0.0):
+    optionalDependencies:
+      '@babel/core': 7.26.9(supports-color@9.4.0)
+      '@babel/template': 7.26.9
       '@types/react': 19.0.10
       react: 19.0.0
 
