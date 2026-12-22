@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "tar-fs@^2.0.0": "2.1.6"
 
 saveExact: true
 
