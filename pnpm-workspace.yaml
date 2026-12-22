@@ -4,7 +4,8 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "form-data@^4.0.0": "4.0.7"
 
 saveExact: true
 
