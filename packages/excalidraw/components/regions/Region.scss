@@ -75,7 +75,10 @@
   }
 
   // legacy `renderTopLeftUI` / `renderTopRightUI` slots that rendered nothing
-  .exc-region-item:has(> .exc-region-top-left-host-slot:empty, > .exc-region-top-right-host-slot:empty) {
+  .exc-region-item:has(
+      > .exc-region-top-left-host-slot:empty,
+      > .exc-region-top-right-host-slot:empty
+    ) {
     display: none;
   }
 

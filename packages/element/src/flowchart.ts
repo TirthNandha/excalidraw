@@ -594,11 +594,11 @@ export class FlowChartNavigator {
     const tolerance = Math.max(nearest * NAVIGATION_TIE_TOLERANCE, 1);
     // how far a candidate's center is off the current node's center line;
     // within a pixel it's a tie (symmetric layouts), left to reading order
-    const offset = (candidate: typeof candidates[number]) =>
+    const offset = (candidate: (typeof candidates)[number]) =>
       Math.abs(candidate.crossCenter - nodeCrossCenter);
     const compareOffsets = (
-      a: typeof candidates[number],
-      b: typeof candidates[number],
+      a: (typeof candidates)[number],
+      b: (typeof candidates)[number],
     ) => (Math.abs(offset(a) - offset(b)) > 1 ? offset(a) - offset(b) : 0);
 
     return candidates

@@ -800,7 +800,7 @@ describe("RemoteCursorTimeline with a button held", () => {
 
     const hovering = frames.filter((f) => f.time > 500 && f.time < 1000);
     const dragging = frames.filter((f) => f.time > 1250 && f.time < 2000);
-    const behind = (f: typeof frames[number]) => f.shown - f.x;
+    const behind = (f: (typeof frames)[number]) => f.shown - f.x;
 
     // hovering, the cursor plays smoothly a little behind
     const hoveringBehind = hovering.map(behind).sort((a, b) => a - b);

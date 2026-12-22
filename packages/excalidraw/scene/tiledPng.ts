@@ -280,7 +280,7 @@ export const renderTiledPng = async ({
   };
 
   const copyImage = (
-    element: typeof bounds[number]["element"],
+    element: (typeof bounds)[number]["element"],
     size: { x: number; y: number; width: number; height: number },
   ) => {
     let copy: HTMLCanvasElement | undefined;
