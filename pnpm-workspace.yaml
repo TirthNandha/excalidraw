@@ -4,7 +4,9 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "semver@^6.0.0": "6.3.2"
+  "semver@^7.0.0": "7.8.6"
 
 saveExact: true
 
