@@ -401,8 +401,8 @@ importers:
         specifier: 0.0.1
         version: 0.0.1
       clsx:
-        specifier: 1.1.1
-        version: 1.1.1
+        specifier: 1.2.1
+        version: 1.2.1
       crc-32:
         specifier: 0.3.0
         version: 0.3.0
@@ -3761,6 +3761,10 @@ packages:
 
   clsx@1.1.1:
     resolution: {integrity: sha512-6/bPho624p3S2pMyvP5kKBPXnI3ufHLObBFCfgx+LkeR5lg2XYy2hqZqUf45ypD8COn2bhgGJSUE+l5dhNBieA==}
+    engines: {node: '>=6'}
+
+  clsx@1.2.1:
+    resolution: {integrity: sha512-EcR6r5a8bj6pu3ycsa/E/cKVGuTgZJZdsyUYHOksG/UHIiKfjxzRxYJpyVBwYaQeOvghal9fcc4PidlgzugAQg==}
     engines: {node: '>=6'}
 
   color-convert@1.9.3:
@@ -10223,6 +10227,8 @@ snapshots:
       wrap-ansi: 7.0.0
 
   clsx@1.1.1: {}
+
+  clsx@1.2.1: {}
 
   color-convert@1.9.3:
     dependencies:
