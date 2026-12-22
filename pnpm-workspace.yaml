@@ -4,7 +4,9 @@ packages:
   - examples/*
 
 overrides:
-  strip-ansi: 6.0.1
+  "strip-ansi": "6.0.1"
+  "js-yaml@^3.0.0": "3.15.3"
+  "js-yaml@^4.0.0": "4.3.3"
 
 saveExact: true
 
