@@ -1,8 +1,8 @@
-import { createIsolation } from "jotai-scope";
 import React from "react";
 import tunnel from "tunnel-rat";
 
 import { RegionRegistry } from "../components/regions/RegionRegistry";
+import { createIsolation } from "../editor-jotai";
 
 export type Tunnel = ReturnType<typeof tunnel>;
 
