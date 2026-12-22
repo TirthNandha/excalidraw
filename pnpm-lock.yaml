@@ -144,8 +144,8 @@ importers:
         specifier: 0.21.1
         version: 0.21.1(supports-color@9.4.0)(vite@5.4.21(@types/node@22.13.10)(sass@1.85.1)(terser@5.39.0))(workbox-build@7.3.0(supports-color@9.4.0))(workbox-window@7.3.0)
       vite-plugin-svgr:
-        specifier: 4.2.0
-        version: 4.2.0(rollup@2.79.2)(supports-color@9.4.0)(typescript@5.9.3)(vite@5.4.21(@types/node@22.13.10)(sass@1.85.1)(terser@5.39.0))
+        specifier: 4.5.0
+        version: 4.5.0(rollup@2.79.2)(supports-color@9.4.0)(typescript@5.9.3)(vite@5.4.21(@types/node@22.13.10)(sass@1.85.1)(terser@5.39.0))
       vitest:
         specifier: 3.0.6
         version: 3.0.6(@types/node@22.13.10)(@vitest/ui@2.0.5)(jsdom@22.1.0(supports-color@9.4.0))(sass@1.85.1)(supports-color@9.4.0)(terser@5.39.0)
@@ -2852,6 +2852,15 @@ packages:
       rollup:
         optional: true
 
+  '@rollup/pluginutils@5.6.1':
+    resolution: {integrity: sha512-UlITTvTz384lAedpWucinI8jncqZ8tTf4CqupMVwu5NAoLYkugx4qQuw6WhST2gYKjg5UKiklmg32imWF2bX8Q==}
+    engines: {node: '>=14.0.0'}
+    peerDependencies:
+      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
+    peerDependenciesMeta:
+      rollup:
+        optional: true
+
   '@rollup/rollup-android-arm-eabi@4.34.9':
     resolution: {integrity: sha512-qZdlImWXur0CFakn2BJ2znJOdqYZKiedEPEVNTBrpfPjc/YuTGcaYZcdmNFTkUj3DU0ZM/AElcM8Ybww3xVLzA==}
     cpu: [arm]
@@ -5451,6 +5460,10 @@ packages:
     resolution: {integrity: sha512-M7BAV6Rlcy5u+m6oPhAPFgJTzAioX/6B0DxyvDlo9l8+T3nLKbrczg2WLUyzd45L8RqfUMyGPzekbMvX2Ldkwg==}
     engines: {node: '>=12'}
 
+  picomatch@4.0.7:
+    resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
+    engines: {node: '>=12'}
+
   pidtree@0.5.0:
     resolution: {integrity: sha512-9nxspIM7OpZuhBxPg73Zvyq7j1QMPMPsGKTqRc2XOaFQauDvoNz9fM1Wdkjmeo7l9GXOZiRs97sPkuayl39wjA==}
     engines: {node: '>=0.10'}
@@ -6409,10 +6422,10 @@ packages:
   vite-plugin-sitemap@0.7.1:
     resolution: {integrity: sha512-4NRTkiWytLuAmcikckrLcLl9iYA20+5v6l8XshcOrzxH1WR8H0O3S6sTQYfjMrE8su/LG6Y0cTodvOdcOIxaLw==}
 
-  vite-plugin-svgr@4.2.0:
-    resolution: {integrity: sha512-SC7+FfVtNQk7So0XMjrrtLAbEC8qjFPifyD7+fs/E6aaNdVde6umlVVh0QuwDLdOMu7vp5RiGFsB70nj5yo0XA==}
+  vite-plugin-svgr@4.5.0:
+    resolution: {integrity: sha512-W+uoSpmVkSmNOGPSsDCWVW/DDAyv+9fap9AZXBvWiQqrboJ08j2vh0tFxTD/LjwqwAd3yYSVJgm54S/1GhbdnA==}
     peerDependencies:
-      vite: ^2.6.0 || 3 || 4 || 5
+      vite: '>=2.6.0'
 
   vite@5.4.21:
     resolution: {integrity: sha512-o5a9xKjbtuhY6Bi5S3+HvbRERmouabWbyUcpXXUA1u+GNUKoROi9byOJ8M0nHbHYHkYICiMlqxkg1KkYmm25Sw==}
@@ -9181,6 +9194,14 @@ snapshots:
       '@types/estree': 1.0.6
       estree-walker: 2.0.2
       picomatch: 4.0.2
+    optionalDependencies:
+      rollup: 2.79.2
+
+  '@rollup/pluginutils@5.6.1(rollup@2.79.2)':
+    dependencies:
+      '@types/estree': 1.0.6
+      estree-walker: 2.0.2
+      picomatch: 4.0.7
     optionalDependencies:
       rollup: 2.79.2
 
@@ -12140,6 +12161,8 @@ snapshots:
 
   picomatch@4.0.2: {}
 
+  picomatch@4.0.7: {}
+
   pidtree@0.5.0: {}
 
   pkg-dir@4.2.0:
@@ -13241,9 +13264,9 @@ snapshots:
 
   vite-plugin-sitemap@0.7.1: {}
 
-  vite-plugin-svgr@4.2.0(rollup@2.79.2)(supports-color@9.4.0)(typescript@5.9.3)(vite@5.4.21(@types/node@22.13.10)(sass@1.85.1)(terser@5.39.0)):
+  vite-plugin-svgr@4.5.0(rollup@2.79.2)(supports-color@9.4.0)(typescript@5.9.3)(vite@5.4.21(@types/node@22.13.10)(sass@1.85.1)(terser@5.39.0)):
     dependencies:
-      '@rollup/pluginutils': 5.1.4(rollup@2.79.2)
+      '@rollup/pluginutils': 5.6.1(rollup@2.79.2)
       '@svgr/core': 8.1.0(supports-color@9.4.0)(typescript@5.9.3)
       '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(supports-color@9.4.0)(typescript@5.9.3))(supports-color@9.4.0)
       vite: 5.4.21(@types/node@22.13.10)(sass@1.85.1)(terser@5.39.0)
